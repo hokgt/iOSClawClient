@@ -1,0 +1,22 @@
+{
+  "gateway": {
+    "url": "wss://gateway.openclaw.com/ws",
+    "api_key": "your_api_key_here"
+  },
+  "voice": {
+    "stt_provider": "deepgram",
+    "stt_api_key": "your_deepgram_key",
+    "tts_provider": "elevenlabs",
+    "tts_api_key": "your_elevenlabs_key",
+    "tts_voice_id": "your_voice_id",
+    "vad_sensitivity": 0.5,
+    "silence_timeout_ms": 1500,
+    "wake_word_enabled": false,
+    "wake_word": "hey alvin"
+  },
+  "ui": {
+    "theme": "system",
+    "haptic_feedback": true,
+    "sound_feedback": true
+  }
+}
